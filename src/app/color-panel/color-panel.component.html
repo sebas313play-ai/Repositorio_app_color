@@ -1,0 +1,41 @@
+
+
+<div class="contenedor">
+
+  <div class="panel">
+
+    <app-color-box
+      [color]="colorActual">
+    </app-color-box>
+
+    <div class="botones">
+
+      <app-color-button
+        texto="Rojo"
+        color="red"
+        (colorClick)="cambiarColor($event)">
+      </app-color-button>
+
+      <app-color-button
+        texto="Azul"
+        color="blue"
+        (colorClick)="cambiarColor($event)">
+      </app-color-button>
+
+      <app-color-button
+        texto="Verde"
+        color="green"
+        (colorClick)="cambiarColor($event)">
+      </app-color-button>
+
+      <app-color-button
+        texto="Amarillo"
+        color="yellow"
+        (colorClick)="cambiarColor($event)">
+      </app-color-button>
+
+    </div>
+
+  </div>
+
+</div>
